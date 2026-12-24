@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "installedAt": "2026-12-24T00:48:13.461Z",
+  "files": {
+    "C:\\Users\\ailri\\OneDrive\\Documentos\\GitHub\\Claude-Desktop\\.claude\\settings.json": {
+      "plugins": [
+        "ruflo-mods@ruflo",
+        "ruflo-swarm@ruflo",
+        "ruflo-console@ruflo",
+        "ruflo-protector@ruflo"
+      ],
+      "marketplace": true,
+      "env": true,
+      "claudeInstalled": []
+    }
+  }
+}
